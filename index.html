@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Temperature converter</title>
+</head>
+
+<body>
+    <div class="app">
+        <h1 class="title">Temperature converter</h1>
+        <p>Enter the temperature, select units and submit</p>
+        <input id="temperature-input" type="number" placeholder="0.00">
+        <select name="" id="from-unit">
+            <option value="" disabled selected>From unit...</option>
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="celseus">Celseus</option>
+            <option value="Kelvin">Kelvin</option>
+        </select>
+        <select name="" id="to-unit">
+            <option value="" disabled selected>To unit...</option>
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="celseus">Celseus</option>
+            <option value="Kelvin">Kelvin</option>
+        </select>
+        <button disabled class="convert-btn">convert</button>
+        <div class="result"></div>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
